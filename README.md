@@ -5,10 +5,20 @@
 Repositori ini digunakan untuk proyek mata kuliah DevOps.
 
 ## Ketua Tim
+## Commit Pertama Anggota
+
+## Ketua Tim
 
 - Nama: Sugianor
 - NIM: 240131116
-- GitHub: halizanor217-source
+- GitHub: desalingsir-blip
+- Peran: Ketua Tim
+
+## Commit Pertama Anggota
+
+- Nama: Sugianor
+- NIM: 240131116
+- GitHub: desalingsir-blip
 - Peran: Ketua Tim
 
 ## Anggota Tim
