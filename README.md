@@ -22,15 +22,15 @@ i
 
 ## Anggota Tim
 - Nama :  Fadi Fadlullah Faisal
-- NIM  :  240131027
+  NIM  :  240131027
 - Nama :  Nor Haliza
-- NIM  :  240131087
+  NIM  :  240131087
 - Nama :  Ahmad Khairul Ziddan
-- NIM  :  240131133
+  NIM  :  240131133
 - Nama :  Mukarramah
-- NIM  :  240131080
+  NIM  :  240131080
 - Nama :  Kamaruddin
-- NIM  :  240131158
+  NIM  :  240131158
 Daftar anggota kelompok akan dilengkapi oleh masing-masing anggota.
 
 ## Tujuan
