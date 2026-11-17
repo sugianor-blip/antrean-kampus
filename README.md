@@ -4,8 +4,6 @@
 
 Repositori ini digunakan untuk proyek mata kuliah DevOps.
 
-## Commit Pertama Anggota
-
 ## Ketua Tim
 
 - Nama: Sugianor
