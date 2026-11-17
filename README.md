@@ -4,9 +4,8 @@
 
 Repositori ini digunakan untuk proyek mata kuliah DevOps.
 
-## Ketua Tim
 ## Commit Pertama Anggota
-
+i
 ## Ketua Tim
 
 - Nama: Sugianor
@@ -22,7 +21,16 @@ Repositori ini digunakan untuk proyek mata kuliah DevOps.
 - Peran: Ketua Tim
 
 ## Anggota Tim
-
+- Nama :  Fadi Fadlullah Faisal
+- NIM  :  240131027
+- Nama :  Nor Haliza
+- NIM  :  240131087
+- Nama :  Ahmad Khairul Ziddan
+- NIM  :  240131133
+- Nama :  Mukarramah
+- NIM  :  240131080
+- Nama :  Kamaruddin
+- NIM  :  240131158
 Daftar anggota kelompok akan dilengkapi oleh masing-masing anggota.
 
 ## Tujuan
