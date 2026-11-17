@@ -31,7 +31,7 @@ i
   NIM  :  240131080
 - Nama :  Kamaruddin
   NIM  :  240131158
-Daftar anggota kelompok akan dilengkapi oleh masing-masing anggota.
+- Daftar anggota kelompok akan dilengkapi oleh masing-masing anggota.
 
 ## Tujuan
 
