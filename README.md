@@ -20,16 +20,20 @@ Repositori ini digunakan untuk proyek mata kuliah DevOps.
 
 ## Anggota Tim
 - Nama :  Fadi Fadlullah Faisal
-  NIM  :  240131027
+- NIM  :  240131027
+- GitHub : Faesyal
 - Nama :  Nor Haliza
-  NIM  :  240131087
+- NIM  :  240131087
+- GitHub : halizanor217-source
 - Nama :  Ahmad Khairul Ziddan
-  NIM  :  240131133
+- NIM  :  240131133
+- GitHub : ahmdziddan78
 - Nama :  Mukarramah
-  NIM  :  240131080
+- NIM  :  240131080
+- GitHub : mkrramhh019-cloud
 - Nama :  Kamaruddin
-  NIM  :  240131158
-- Daftar anggota kelompok akan dilengkapi oleh masing-masing anggota.
+- NIM  :  240131158
+- GitHub : kamaruddin-kmr
 
 ## Tujuan
 
